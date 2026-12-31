@@ -1,0 +1,31 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance Checker</title>
+</head>
+<body>
+
+    <h2>Student Attendance Checker</h2>
+
+    <script>
+
+        let totalClasses = 100;
+        let attendedClasses = 65;
+
+        let attendancePercentage = (attendedClasses / totalClasses) * 100;
+
+        console.log("Total Classes: " + totalClasses);
+        console.log("Attended Classes: " + attendedClasses);
+
+        console.log("Attendance Percentage: " + attendancePercentage + "%");
+
+        if (attendancePercentage < 75) {
+            console.log("Low Attendance Warning");
+        }
+
+    </script>
+
+</body>
+</html>

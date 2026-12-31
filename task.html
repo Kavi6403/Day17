@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Withdrawal System</title>
+</head>
+<body>
+
+    <h2>ATM Withdrawal System</h2>
+
+    <script>
+
+        let accountBalance = 10000;
+        let withdrawalAmount = 3000;
+
+        console.log("Account Balance: ₹" + accountBalance);
+        console.log("Withdrawal Amount: ₹" + withdrawalAmount);
+
+        if (withdrawalAmount > 0 && withdrawalAmount <= accountBalance) {
+
+            accountBalance = accountBalance - withdrawalAmount;
+
+            console.log("Withdrawal Successful");
+            console.log("Remaining Balance: ₹" + accountBalance);
+
+        } else {
+
+            console.log("Invalid Amount or Insufficient Balance");
+
+        }
+
+    </script>
+
+</body>
+</html>

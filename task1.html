@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grade Calculator</title>
+</head>
+<body>
+
+    <h2>Student Grade Calculator</h2>
+
+    <script>
+
+        let tamil = 85;
+        let english = 75;
+        let mathematics = 90;
+        let science = 80;
+        let socialScience = 70;
+
+        let total = tamil + english + mathematics + science + socialScience;
+
+        let percentage = (total / 500) * 100;
+
+        console.log("Tamil: " + tamil);
+        console.log("English: " + english);
+        console.log("Mathematics: " + mathematics);
+        console.log("Science: " + science);
+        console.log("Social Science: " + socialScience);
+
+        console.log("Total Marks: " + total + "/500");
+        console.log("Percentage: " + percentage + "%");
+
+        if (tamil < 35 || english < 35 || mathematics < 35 || science < 35 || socialScience < 35) {
+
+            console.log("Grade: Fail");
+
+        } else if (percentage >= 90) {
+
+            console.log("Grade: A+");
+
+        } else if (percentage >= 80) {
+
+            console.log("Grade: A");
+
+        } else if (percentage >= 70) {
+
+            console.log("Grade: B");
+
+        } else if (percentage >= 60) {
+
+            console.log("Grade: C");
+
+        } else if (percentage >= 50) {
+
+            console.log("Grade: D");
+
+        } else {
+
+            console.log("Grade: E");
+
+        }
+
+    </script>
+
+</body>
+</html>
